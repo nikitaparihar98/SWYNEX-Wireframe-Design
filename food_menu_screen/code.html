@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite — Explore Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3B3B3B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#525252',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFDE',
+        'light-on-secondary-container': '#1C1B1B',
+        'light-tertiary': '#3E3A39',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FCF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E7',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'dark-primary': '#C8C6C6',
+        'dark-on-primary': '#303030',
+        'dark-primary-container': '#525252',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C8C6C5',
+        'dark-on-secondary': '#313030',
+        'dark-secondary-container': '#4A4949',
+        'dark-on-secondary-container': '#E5E2E1',
+        'dark-tertiary': '#CCC5C4',
+        'dark-on-tertiary': '#33302F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-surface-container-highest': '#353434',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Albert Sans"', 'sans-serif'],
+        'title': ['"Albert Sans"', 'sans-serif'],
+        'body': ['"Reddit Sans"', 'sans-serif'],
+        'label': ['"Reddit Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@600;700&amp;family=Reddit+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Bar -->
+    <div>
+      <header class="px-page-margin py-gutter-md border-b border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-7 h-7 rounded-sm border border-light-primary bg-light-surface-container flex items-center justify-center">
+            <span class="font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">CB</span>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-md text-light-on-surface leading-tight" data-design-text-token="headline-md">Explore Menu</h1>
+          </div>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open cart" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count" class="absolute -top-1.5 -right-1.5 min-w-[16px] h-4 px-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-[10px] leading-4 text-center tabular-nums">2</span>
+        </button>
+      </header>
+
+      <!-- Main Content -->
+      <main class="px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+
+        <!-- Search Bar -->
+        <section aria-label="Search menu">
+          <!-- COMPONENT: searchbar-standard -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault();" class="flex items-center w-full rounded bg-light-surface-container-lowest border border-light-outline focus-within:border-light-primary">
+            <span class="pl-gutter-md text-light-on-surface-variant flex items-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[18px]">search</span>
+            </span>
+            <input id="menu-search-input" type="search" aria-label="Search food items" placeholder="Search food items..." oninput="filterMenu()" class="w-full bg-transparent border-0 px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="px-gutter-md py-gutter-sm border-l border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Go</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Horizontal Category Filters -->
+        <section aria-label="Category filters" class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs">
+          <button type="button" data-cat="all" onclick="setCategory(&#39;all&#39;, this)" class="cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-sm" data-design-text-token="label-sm">All</button>
+          <button type="button" data-cat="snacks" onclick="setCategory(&#39;snacks&#39;, this)" class="cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-sm" data-design-text-token="label-sm">Snacks</button>
+          <button type="button" data-cat="meals" onclick="setCategory(&#39;meals&#39;, this)" class="cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-sm" data-design-text-token="label-sm">Meals</button>
+          <button type="button" data-cat="beverages" onclick="setCategory(&#39;beverages&#39;, this)" class="cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-sm" data-design-text-token="label-sm">Beverages</button>
+          <button type="button" data-cat="desserts" onclick="setCategory(&#39;desserts&#39;, this)" class="cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-sm" data-design-text-token="label-sm">Desserts</button>
+        </section>
+
+        <!-- Available Food Items List -->
+        <section aria-label="Available food items" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Available Items</h2>
+            <span id="item-count" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">6 items</span>
+          </div>
+
+          <div id="menu-list" class="border border-light-outline-variant rounded bg-light-surface-container-lowest divide-y divide-light-outline-variant">
+
+            <!-- Item 1: Veg Sandwich -->
+            <article data-category="snacks" data-name="veg sandwich" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Veg Sandwich</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Grilled cucumber, tomato &amp; cheese</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹40</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 40)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            </article>
+
+            <!-- Item 2: Paneer Wrap -->
+            <article data-category="meals" data-name="paneer wrap" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Paneer Wrap</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Spiced paneer &amp; onion flatbread</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹65</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 65)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            </article>
+
+            <!-- Item 3: Masala Dosa -->
+            <article data-category="meals" data-name="masala dosa" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Masala Dosa</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crisp dosa, sambar &amp; chutney</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹55</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 55)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Added</span>
+              </button>
+            </article>
+
+            <!-- Item 4: Veg Burger -->
+            <article data-category="snacks" data-name="veg burger" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Veg Burger</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crispy potato patty &amp; lettuce</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹50</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 50)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            </article>
+
+            <!-- Item 5: Cold Coffee -->
+            <article data-category="beverages" data-name="cold coffee" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cold Coffee</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chilled espresso &amp; milk, 250 ml</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹45</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 45)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Added</span>
+              </button>
+            </article>
+
+            <!-- Item 6: Samosa (2 pcs) -->
+            <article data-category="snacks" data-name="samosa" class="p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="inline-flex items-center justify-center w-3 h-3 border border-light-primary shrink-0" title="Vegetarian" aria-label="Vegetarian">
+                      <span class="w-1.5 h-1.5 bg-light-primary"></span>
+                    </span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Samosa (2 pcs)</h3>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Served with mint chutney</p>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹25</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">· Available</span>
+                  </div>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addToCart(this, 25)" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Cart Summary + Bottom Navigation Bar -->
+    <div>
+      <div id="cart-summary" class="px-page-margin py-gutter-sm border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">2 items</span>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">· ₹100</span>
+        </div>
+        <a href="#cart" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">View Cart</a>
+      </div>
+
+      <nav aria-label="Primary navigation" class="border-t border-light-outline-variant bg-light-surface-container-lowest grid grid-cols-4">
+        <a href="../home/Home.html" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="#menu" aria-current="page" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-light-primary text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant_menu</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+        </a>
+        <a href="#orders" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+        </a>
+        <a href="#profile" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    let activeCategory = 'all';
+    let cartItems = 2;
+    let cartTotal = 100;
+
+    function setCategory(cat, btn) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.className = 'cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-sm';
+      });
+      btn.className = 'cat-btn shrink-0 px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-sm';
+      filterMenu();
+    }
+
+    function filterMenu() {
+      const q = (document.getElementById('menu-search-input').value || '').trim().toLowerCase();
+      const rows = document.querySelectorAll('#menu-list > article');
+      let visible = 0;
+      rows.forEach(row => {
+        const catMatch = activeCategory === 'all' || row.dataset.category === activeCategory;
+        const nameMatch = !q || row.dataset.name.includes(q);
+        const show = catMatch && nameMatch;
+        row.classList.toggle('hidden', !show);
+        if (show) visible += 1;
+      });
+      document.getElementById('item-count').textContent = visible + (visible === 1 ? ' item' : ' items');
+    }
+
+    function addToCart(btn, price) {
+      const label = btn.querySelector('span');
+      const isAdded = label.textContent.trim() === 'Added';
+      if (isAdded) {
+        cartItems = Math.max(0, cartItems - 1);
+        cartTotal = Math.max(0, cartTotal - price);
+        label.textContent = 'Add';
+        btn.className = 'shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change';
+      } else {
+        cartItems += 1;
+        cartTotal += price;
+        label.textContent = 'Added';
+        btn.className = 'shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change';
+      }
+      document.getElementById('cart-count').textContent = String(cartItems);
+      const summary = document.getElementById('cart-summary');
+      if (summary) {
+        const spans = summary.querySelectorAll('span');
+        spans[0].textContent = cartItems + (cartItems === 1 ? ' item' : ' items');
+        spans[1].textContent = '· ₹' + cartTotal;
+      }
+    }
+  </script>
+
+
+</body></html>

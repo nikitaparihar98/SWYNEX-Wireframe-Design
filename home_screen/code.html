@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3B3B3B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#525252',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFDE',
+        'light-on-secondary-container': '#1C1B1B',
+        'light-tertiary': '#3E3A39',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FCF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E7',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'dark-primary': '#C8C6C6',
+        'dark-on-primary': '#303030',
+        'dark-primary-container': '#525252',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C8C6C5',
+        'dark-on-secondary': '#313030',
+        'dark-secondary-container': '#4A4949',
+        'dark-on-secondary-container': '#E5E2E1',
+        'dark-tertiary': '#CCC5C4',
+        'dark-on-tertiary': '#33302F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-surface-container-highest': '#353434',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Albert Sans"', 'sans-serif'],
+        'title': ['"Albert Sans"', 'sans-serif'],
+        'body': ['"Reddit Sans"', 'sans-serif'],
+        'label': ['"Reddit Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@600;700&amp;family=Reddit+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Bar -->
+    <div>
+      <header class="px-page-margin py-gutter-md border-b border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-7 h-7 rounded-sm border border-light-primary bg-light-surface-container flex items-center justify-center">
+            <span class="font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">CB</span>
+          </div>
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">CampusBite</span>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open cart" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count" class="hidden absolute -top-1.5 -right-1.5 min-w-[16px] h-4 px-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-[10px] leading-4 text-center tabular-nums">0</span>
+        </button>
+      </header>
+
+      <!-- Main Content -->
+      <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+        <!-- Greeting & Subtitle -->
+        <section aria-label="Greeting" class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Good afternoon, Aarav
+          </h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Pre-order before your lecture break to skip the canteen queue.
+          </p>
+        </section>
+
+        <!-- Search Bar -->
+        <section aria-label="Search menu">
+          <!-- COMPONENT: searchbar-standard -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full rounded bg-light-surface-container-lowest border border-light-outline focus-within:border-light-primary">
+            <span class="pl-gutter-md text-light-on-surface-variant flex items-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[18px]">search</span>
+            </span>
+            <input id="home-search-input" type="search" aria-label="Search canteen food items" placeholder="Search samosa, dosa, coffee..." class="w-full bg-transparent border-0 px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="px-gutter-md py-gutter-sm border-l border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Go</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Food Categories -->
+        <section aria-label="Food categories" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Categories</h2>
+            <a href="#menu" class="font-label text-label-sm text-light-on-surface-variant underline underline-offset-2" data-design-text-token="label-sm">View all</a>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-sm">
+            <a href="#snacks" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="py-gutter-sm px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">bakery_dining</span>
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Snacks</span>
+            </a>
+            <a href="#meals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="py-gutter-sm px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">lunch_dining</span>
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Meals</span>
+            </a>
+            <a href="#beverages" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="py-gutter-sm px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">local_cafe</span>
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Beverages</span>
+            </a>
+            <a href="#desserts" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="py-gutter-sm px-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">icecream</span>
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Desserts</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Today's Special -->
+        <section aria-label="Today&#39;s Special" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Today&#39;s Special</h2>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Express Counter</span>
+          </div>
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-16 h-16 shrink-0 rounded-sm bg-light-surface-container-high border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+              </div>
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Masala Dosa Combo</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crisp dosa, sambar &amp; chutney</p>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹55</span>
+              </div>
+            </div>
+            <footer class="shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addItem(this)" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+
+        <!-- Popular Items -->
+        <section aria-label="Popular Items" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Popular Items</h2>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Quick prep</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- Item 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Veg Puff</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Flaky pastry, spiced potato</p>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹20</span>
+                </div>
+              </div>
+              <footer class="shrink-0">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addItem(this)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cold Coffee</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chilled, 250 ml cup</p>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹45</span>
+                </div>
+              </div>
+              <footer class="shrink-0">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addItem(this)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <div class="w-12 h-12 shrink-0 rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">IMG</span>
+                </div>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Samosa (2 pcs)</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Served with mint chutney</p>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹25</span>
+                </div>
+              </div>
+              <footer class="shrink-0">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="addItem(this)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="border-t border-light-outline-variant bg-light-surface-container-lowest grid grid-cols-4">
+      <a href="#home" aria-current="page" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-light-primary text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="#menu" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+      </a>
+      <a href="#orders" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="#profile" class="py-gutter-sm flex flex-col items-center justify-center gap-gutter-xs border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    let count = 0;
+    function addItem(btn) {
+      count += 1;
+      const badge = document.getElementById('cart-count');
+      if (badge) {
+        badge.textContent = String(count);
+        badge.classList.remove('hidden');
+      }
+      const label = btn.querySelector('span');
+      if (label) {
+        label.textContent = 'Added';
+        setTimeout(() => { label.textContent = 'Add'; }, 900);
+      }
+    }
+  </script>
+
+
+</body></html>
